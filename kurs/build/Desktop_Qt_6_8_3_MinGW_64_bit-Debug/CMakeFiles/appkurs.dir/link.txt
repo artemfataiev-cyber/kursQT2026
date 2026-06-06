@@ -1,0 +1,3 @@
+E:\papko\perefer\qtqt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\appkurs.dir/objects.a
+E:\papko\perefer\qtqt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\appkurs.dir/objects.a @CMakeFiles\appkurs.dir\objects1.rsp
+E:\papko\perefer\qtqt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\appkurs.dir/objects.a -Wl,--no-whole-archive -o appkurs.exe -Wl,--out-implib,libappkurs.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\appkurs.dir\linkLibs.rsp

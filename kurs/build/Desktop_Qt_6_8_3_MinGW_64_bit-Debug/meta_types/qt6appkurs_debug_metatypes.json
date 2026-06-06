@@ -1,0 +1,174 @@
+[
+    {
+        "classes": [
+            {
+                "className": "RouteManager",
+                "lineNumber": 19,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "text",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "isPointA",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 4,
+                        "name": "searchLocation",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "lat",
+                                "type": "double"
+                            },
+                            {
+                                "name": "lon",
+                                "type": "double"
+                            },
+                            {
+                                "name": "isPointA",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 5,
+                        "name": "getAddressFromCoords",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "latA",
+                                "type": "double"
+                            },
+                            {
+                                "name": "lonA",
+                                "type": "double"
+                            },
+                            {
+                                "name": "latB",
+                                "type": "double"
+                            },
+                            {
+                                "name": "lonB",
+                                "type": "double"
+                            }
+                        ],
+                        "index": 6,
+                        "name": "fetchRoute",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "name": "lastSavedRoute",
+                        "notify": "lastSavedRouteChanged",
+                        "read": "lastSavedRoute",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false
+                    }
+                ],
+                "qualifiedClassName": "RouteManager",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "lat",
+                                "type": "double"
+                            },
+                            {
+                                "name": "lon",
+                                "type": "double"
+                            },
+                            {
+                                "name": "fullAddress",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "shortAddress",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "isPointA",
+                                "type": "bool"
+                            },
+                            {
+                                "name": "displayName",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "locationFound",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "fullAddress",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "shortAddress",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "isPointA",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 1,
+                        "name": "addressFromCoordsFound",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "pathPoints",
+                                "type": "QVariantList"
+                            },
+                            {
+                                "name": "distance",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 2,
+                        "name": "routeFetched",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "name": "lastSavedRouteChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "routemanager.h",
+        "outputRevision": 68
+    }
+]

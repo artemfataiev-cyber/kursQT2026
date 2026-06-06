@@ -1,0 +1,205 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-6fc1b9f2e1e9eeac2e07.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "kurs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-6cd811b19e6a72b793cd.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-2b0087f88698d65889a5.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-10e5383816e6a3f6e96a.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-a34d56e7df2c579be467.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-e6defb8c3315a8d0723b.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs-Debug-de98165081c5985e316f.json",
+					"name" : "appkurs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_autogen-Debug-3d250f1a267399c833a9.json",
+					"name" : "appkurs_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_autogen_timestamp_deps-Debug-7d7ab53651868706553a.json",
+					"name" : "appkurs_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_copy_qml-Debug-9709402452198b1673a9.json",
+					"name" : "appkurs_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_copy_res-Debug-d13567e62de0dd9f38bf.json",
+					"name" : "appkurs_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_generate_qmlls_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_generate_qmlls_ini_file-Debug-f1cfa29c849c21c5fa8a.json",
+					"name" : "appkurs_generate_qmlls_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_qmlimportscan-Debug-f16b4b673bc9a97d0e2e.json",
+					"name" : "appkurs_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_qmllint-Debug-5d75e7832c7e61187e4a.json",
+					"name" : "appkurs_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_qmllint_json-Debug-e8d9c31feddac6e24d52.json",
+					"name" : "appkurs_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_qmllint_module-Debug-6dd37797e04ef13ddb18.json",
+					"name" : "appkurs_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkurs_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkurs_qmltyperegistration-Debug-6a7811a572839b7c454f.json",
+					"name" : "appkurs_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appkurs_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appkurs_aotstats_target-Debug-148f436c2bcae386ceca.json",
+					"name" : "module_appkurs_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/files/proekti/qt/kursoviy/kurs/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug",
+		"source" : "D:/files/proekti/qt/kursoviy/kurs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

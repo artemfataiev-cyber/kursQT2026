@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_appkurs_FILE D:/files/proekti/qt/kursoviy/kurs/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/appkurs.exe)
+set(__QT_DEPLOY_TARGET_appkurs_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_appkurs_RUNTIME_DLLS E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6Quick.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6Positioning.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6QmlMeta.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6QmlWorkerScript.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6QmlModels.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6Qml.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6Network.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6OpenGL.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6Gui.dll;E:/papko/perefer/qtqt/6.8.3/mingw_64/bin/Qt6Core.dll)

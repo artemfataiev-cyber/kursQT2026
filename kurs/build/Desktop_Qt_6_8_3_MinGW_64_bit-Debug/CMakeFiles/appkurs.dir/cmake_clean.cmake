@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_appkurs_raw_qml_0.cpp"
+  ".qt/rcc/qrc_qmake_kurs.cpp"
+  ".rcc/qmlcache/appkurs_Main_qml.cpp"
+  ".rcc/qmlcache/appkurs_Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/appkurs_qmlcache_loader.cpp"
+  "CMakeFiles/appkurs.dir/appkurs_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/appkurs.dir/appkurs_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/appkurs.dir/appkurs_qmltyperegistrations.cpp.obj"
+  "CMakeFiles/appkurs.dir/appkurs_qmltyperegistrations.cpp.obj.d"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/qrc_appkurs_raw_qml_0.cpp.obj"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/qrc_appkurs_raw_qml_0.cpp.obj.d"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_kurs.cpp.obj"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_kurs.cpp.obj.d"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.rcc/qmlcache/appkurs_Main_qml.cpp.obj"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.rcc/qmlcache/appkurs_Main_qml.cpp.obj.d"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.rcc/qmlcache/appkurs_qmlcache_loader.cpp.obj"
+  "CMakeFiles/appkurs.dir/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.rcc/qmlcache/appkurs_qmlcache_loader.cpp.obj.d"
+  "CMakeFiles/appkurs.dir/main.cpp.obj"
+  "CMakeFiles/appkurs.dir/main.cpp.obj.d"
+  "CMakeFiles/appkurs.dir/routemanager.cpp.obj"
+  "CMakeFiles/appkurs.dir/routemanager.cpp.obj.d"
+  "CMakeFiles/appkurs_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/appkurs_autogen.dir/ParseCache.txt"
+  "appkurs_autogen"
+  "appkurs.exe"
+  "appkurs.exe.manifest"
+  "appkurs.pdb"
+  "appkurs_autogen/mocs_compilation.cpp"
+  "appkurs_autogen/timestamp"
+  "appkurs_qmltyperegistrations.cpp"
+  "kurs/appkurs.qmltypes"
+  "libappkurs.dll.a"
+  "meta_types/appkurs_json_file_list.txt"
+  "meta_types/appkurs_json_file_list.txt.timestamp"
+  "meta_types/qt6appkurs_debug_metatypes.json"
+  "meta_types/qt6appkurs_debug_metatypes.json.gen"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/appkurs.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

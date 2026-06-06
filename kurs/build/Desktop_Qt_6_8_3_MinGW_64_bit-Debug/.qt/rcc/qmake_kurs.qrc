@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/kurs">
+    <file alias="qmldir">D:/files/proekti/qt/kursoviy/kurs/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/kurs/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,10 @@
+-I
+D:/files/proekti/qt/kursoviy/kurs/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug
+-I
+E:/papko/perefer/qtqt/6.8.3/mingw_64/qml
+--resource
+D:/files/proekti/qt/kursoviy/kurs/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/qmake_kurs.qrc
+--resource
+D:/files/proekti/qt/kursoviy/kurs/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/appkurs_raw_qml_0.qrc
+--module
+kurs
